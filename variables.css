@@ -1,0 +1,70 @@
+:root {
+  /* Modern & Premium Color Palette */
+  --primary: #6366f1;
+  --primary-glow: rgba(99, 102, 241, 0.5);
+  --secondary: #a855f7;
+  --accent: #f43f5e;
+
+  --bg-dark: #0f172a;
+  --bg-card: rgba(30, 41, 59, 0.7);
+  --bg-glass: rgba(255, 255, 255, 0.05);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #94a3b8;
+  /* Increased from #64748b for accessibility */
+
+  /* Glassmorphism */
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --glass-blur: blur(12px);
+
+  /* Fonts */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing (8px baseline) */
+  --space-2: 0.125rem;
+  /* 2px */
+  --space-4: 0.25rem;
+  /* 4px */
+  --space-8: 0.5rem;
+  /* 8px */
+  --space-16: 1rem;
+  /* 16px */
+  --space-24: 1.5rem;
+  /* 24px */
+  --space-32: 2rem;
+  /* 32px */
+  --space-48: 3rem;
+  /* 48px */
+  --space-64: 4rem;
+  /* 64px */
+  --space-xl: 8rem;
+  /* 128px */
+
+  /* Legacy mapping for backward compatibility */
+  --space-xs: var(--space-8);
+  --space-sm: var(--space-16);
+  --space-md: var(--space-32);
+  --space-lg: var(--space-64);
+
+  /* Transitions */
+  --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.2s ease;
+
+  /* Breakpoints */
+  --breakpoint-mobile: 768px;
+  --breakpoint-tablet: 1024px;
+  --breakpoint-desktop: 1440px;
+}
+
+[data-theme='light'] {
+  --bg-dark: #f8fafc;
+  --bg-card: rgba(255, 255, 255, 0.8);
+  --bg-glass: rgba(0, 0, 0, 0.03);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --glass-border: rgba(0, 0, 0, 0.05);
+}
